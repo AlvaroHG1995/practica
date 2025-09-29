@@ -1,0 +1,25 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_pokemon1"
+        android:title="Pokemon 1" />
+    <item
+        android:id="@+id/action_pokemon2"
+        android:title="Pokemon 2"
+         />
+    <item
+        android:id="@+id/action_pokemon3"
+        android:title="Pokemon 3"
+        />
+    <item
+        android:id="@+id/action_pokemon4"
+        android:title="Pokemon 4"
+        />
+    <item
+        android:id="@+id/action_pokemon5"
+        android:title="Pokemon 5"
+         />
+    <item
+        android:id="@+id/action_pokemon6"
+        android:title="Pokemon 6"
+        />
+</menu>
